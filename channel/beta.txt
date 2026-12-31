@@ -1,0 +1,23 @@
+lavae-channel 1
+channel = beta
+serial = 1
+issued = 2026-12-31
+version = 0.1.0-beta.2
+package = x64 4877397 555eb4f8552854d9679a9643a7b5bf169b9310759e53977a82c75cfbe6067108
+note = Updates: Lavä looks for a new version once a day and tells you. Nothing is installed until you say so, and if a new version doesn't start properly, the one before comes back by itself. All of it can be turned off in Advanced > Updates
+note = Older copies: if a file with your notes, layouts or timers is damaged, Lavä can bring back a copy from an earlier day
+note = Safety copies: a few older copies of your data stay on your PC, not encrypted. You can see their size and delete them in Backup & restore
+note = Diagnostics: a short technical log that stays on your PC, to read, copy or delete. It never holds your notes, clipboard or file names
+note = Lavä comes back to the front when Windows puts it behind other windows, without taking the keyboard or covering a full-screen game
+note = What you are writing is saved when Windows shuts down, restarts or signs you out, and apps that Lavä had turned down get their volume back
+note = Pictures are never deleted because a layout couldn't be read
+note = A file that another program holds for a moment is read again, instead of being taken for empty
+note = Letters typed with AltGr, such as @ and €, no longer set off shortcuts
+note = Reset position and behaviour resets what it says and nothing else
+note = Lavä finds the display you chose again after Windows renames it, and starts on the main display on a new PC
+note = Lavä draws itself again after the graphics driver restarts
+note = Beta 1 can't update itself: put the new lavae.exe in place of the old one, once. Your data stays. The steps are on the front page
+note = Lavä still has no publisher's certificate, so Windows may warn you, and Smart App Control may block it
+note = On USB sticks with exFAT or FAT32 Lavä can't update itself; put the new lavae.exe in place by hand
+note = Tested on Windows 11 only
+signature = 1e52f6e0ddd625e00c90bb2b4d81c918231b05aff43b9f668768746af33f408de21ac7b256225b6b9d793a8c6252326db2efab5e1bb7f730ef3c2f7fc2048a50
