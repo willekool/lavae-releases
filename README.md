@@ -1,6 +1,6 @@
 # Lavä
 
-A small panel that rests at the edge of your screen: music, volume, games, timers, reminders and notes, there when you want them and out of the way when you don't.
+A small panel that rests at the edge of your screen: music, volume, games, timers, reminders, notes, copied text and files, there when you want them and out of the way when you don't.
 
 Lavä is a beta. It works on 64-bit Windows 11 and Windows 10 version 1809 or later, and has been tested on Windows 11 only.
 
